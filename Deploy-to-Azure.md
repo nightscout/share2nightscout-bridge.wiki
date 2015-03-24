@@ -3,7 +3,7 @@
 [repo]: https://github.com/bewest/share2nightscout-bridge
 [releases]: https://github.com/bewest/share2nightscout-bridge/releases
 
-Setting up the Share to Nightscout bridge to Azure is very easy assuming you already have a Nightscout website hosted on Azure.  If you do not have a Nightscout website, it may be easier to [[Deploy to Heroku]].  Or, visit the [Nightscout Setup Guide][setup-guide] to setup a new Nightscout website on Azure.
+Setting up the Share to Nightscout bridge on Azure is very easy assuming you already have a Nightscout website hosted on Azure.  If you do not have a Nightscout website, it may be easier to [[Deploy to Heroku]].  Or, visit the [Nightscout Setup Guide][setup-guide] to setup a new Nightscout website on Azure.
 
 ### Deployment Overview
 
