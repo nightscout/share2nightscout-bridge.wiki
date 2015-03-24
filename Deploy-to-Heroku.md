@@ -41,7 +41,7 @@ If you need a Nightscout website for the bridge, follow the general steps below.
 
 #### Deploy a Share to Nightscout bridge
 
-1. Login to your [GitHub][github] account.  If you don't have a GitHub account, follow the steps in the previous section.
+1. Login to your [GitHub][github] account.  If you don't have a GitHub account, create one.
 2. Fork a copy of [share2nightscout-bridge][repo] to your GitHub account.
 3. From your copy of share2nightscout-bridge on GitHub, click on the purple **Deploy to Heroku** button in the README.
 4. On the Heroku deploy screen, enter an app name for your bridge.
