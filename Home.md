@@ -3,7 +3,7 @@
 [c-r-m]: https://github.com/nightscout/cgm-remote-monitor
 [Azure Pass]: http://azure.nightscoutfoundation.org/
 
-### Overview
+### Introduction
 
 The Share to Nightscout bridge copies your CGM data from Dexcom web services to a Nightscout website.  The bridge runs continuously, periodically querying Dexcom's Share web services for new CGM data.  The bridge relays any new data to a Nightscout website ([cgm-remote-monitor][c-r-m]) via the REST API.  The website then stores the data in a Mongo database.  
 
