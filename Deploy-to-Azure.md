@@ -43,7 +43,7 @@ You will perform the following steps to deploy the Share to Nightscout bridge.
 2. Click **Add a job** to create a new webjob.
 ![Add a job](https://cloud.githubusercontent.com/assets/7684327/6658357/265f28f4-cb3d-11e4-880b-3e2659274fe5.png)
 
-3. Enter a name such as `share-ms-bridge` in the **Name** field.
+3. Enter a name such as `share-ns-bridge` in the **Name** field.
 
 4. Click **Browse for file** and choose the **nightscout-sidecar.zip** file you downloaded.
 
