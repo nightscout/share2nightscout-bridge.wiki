@@ -27,7 +27,7 @@ You will perform the following steps to deploy the Share to Nightscout bridge.
 2. Click on your website name, then click on the Configure tab.
 ![Configure tab](https://camo.githubusercontent.com/bddd0189e2953c20fc5368cf831f4aa0b3f4afed/687474703a2f2f692e696d6775722e636f6d2f64495052486a742e706e67)
 
-3. Scroll down to option for "ALWAYS ON".  Slide that from off to on.  If it is greyed out, you must first change your website hosting plan to "Basic".  Without the Always On option, your bridge will not operate continuously, and your Nightscout website will not update consistently.
+3. Scroll down to option for "ALWAYS ON".  Change the setting from off to on.  If it is greyed out, you must first change your website hosting plan to "Basic" on the Scale tab for your website.  Without the Always On option, your bridge will not operate continuously, and your Nightscout website will not update reliably.  **If you do not have an active Azure Pass obtained from the Nightscout Foundation, Basic web hosting services will cost about $50 per month.**
 
 4. Scroll down to the "connection strings" section and add the `DEXCOM_ACCOUNT_NAME` and `DEXCOM_PASSWORD` variables.  Add the `API_SECRET` variable if it is not already present.  `API_SECRET` must be at least 12 characters long.  Press Save at the bottom of the page to save your changes. **All variables must have their type set to Custom.  The default is SQL Database, which will not work.**
 ![Connection strings](https://camo.githubusercontent.com/5edf8f4a1f3278051d1ef367fca9c2ec82d6bb13/687474703a2f2f692e696d6775722e636f6d2f6d3368424e6c452e706e67)
