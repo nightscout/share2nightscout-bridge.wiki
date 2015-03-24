@@ -10,7 +10,7 @@ Setting up the Share to Nightscout bridge to Azure is very easy assuming you alr
 You will perform the following steps to deploy the Share to Nightscout bridge.
 
 * Download the latest bridge sidecar
-* Add website variables
+* Add Nightscout website variables
 * Deploy the bridge sidecar as a webjob
 
 #### Download the bridge sidecar
