@@ -15,9 +15,9 @@ If you have not yet, please read the [README][repo] for more information.
 
 ### Azure vs. Heroku?
 
-Deploying the bridge to Azure makes sense if you already have a Nightscout website hosted on Azure that you plan to dedicate to the bridge.  You should not use a Nightscout website that that uses data uploaded from the Nightscout Android uploader, unless you plan to discontinue using the Nightscout uploader.
+Deploying the bridge to Azure makes sense if you already have a Nightscout website hosted on Azure that you plan to dedicate to the bridge.  You should not use a Nightscout website that that uses CGM data uploaded from the Nightscout Android uploader, unless you plan to discontinue using the Nightscout uploader.
 
-On Azure, the bridge is configured as a webjob for your Nightscout website via the Azure Management Portal.  For good performance, the webjob should run continuously which requires the "Basic" web hosting plan.  The Basic plan will cost about $50 per month, but you can eliminate this cost for several months if you have signed up for an [Azure Pass][Azure Pass] through the Nightscout Foundation.
+On Azure, the bridge is configured as a webjob for your Nightscout website via the Azure Management Portal.  For good webjob performance, your website should be set to "Always On" which requires the "Basic" web hosting plan.  The Basic plan will cost about $50 per month, but you can eliminate this cost for several months if you have signed up for an [Azure Pass][Azure Pass] through the Nightscout Foundation.
 
 Deploying the bridge to Heroku makes sense for users who want to avoid paying for a "Basic" web hosting plan through Azure, as well as for Share users who do not have an existing Nightscout website.  On Heroku, the bridge runs as a standalone app that forwards the CGM data to your Nightscout website.  Your Nightscout website can be hosted anywhere including Azure and Heroku.  The bridge should not incur any monthly charges running on Heroku when configured to use a single Heroku dyno.
 
