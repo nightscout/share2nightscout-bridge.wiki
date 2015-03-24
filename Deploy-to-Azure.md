@@ -56,6 +56,7 @@ You will perform the following steps to deploy the Share to Nightscout bridge.
 #### Verify operation
 
 After you have deployed your Share to Nightscout bridge, you will need to wait at least three minutes for data to upload to your Nightscout website.  Once you verify that your website is showing current data, you are done.
+
 #### More information
 
 See the [README][repo] for details about additional variables you can set to control how your bridge operates.
