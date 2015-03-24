@@ -19,7 +19,7 @@ You will perform the following steps to deploy the Share to Nightscout bridge.
 
 2. Download the **nightscout-sidecar.zip** file from the latest release to your computer.
 
-#### Add variables
+#### Add Nightscout website variables
 
 1. Login to the [Azure Management Portal.][azure-portal]  
 
