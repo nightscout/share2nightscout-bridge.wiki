@@ -21,8 +21,8 @@ On Heroku, the bridge runs as a standalone app that forwards the CGM data to you
 
 ### Deploy to Azure
 
-[[AzureQuickStart]]
+[[Deploy to Azure]]
 
 ### Deploy to Heroku
 
-[[HerokuQuickStart]]
+[[Deploy to Heroku]]
