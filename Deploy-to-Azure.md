@@ -2,8 +2,11 @@
 [azure-portal]: https://manage.windowsazure.com
 [repo]: https://github.com/bewest/share2nightscout-bridge
 [releases]: https://github.com/bewest/share2nightscout-bridge/releases
+[Azure Pass]: http://azure.nightscoutfoundation.org/
 
-Setting up the Share to Nightscout bridge on Azure is very easy assuming you already have a Nightscout website hosted on Azure.  If you do not have a Nightscout website, it may be easier to [[Deploy to Heroku]].  Or, visit the [Nightscout Setup Guide][setup-guide] to setup a new Nightscout website on Azure.
+Setting up the Share to Nightscout bridge on Azure is very easy assuming you already have a Nightscout website hosted on Azure.  If you do not have a Nightscout website, it may be easier to [[Deploy to Heroku]].  Or, visit the [Nightscout Setup Guide][setup-guide] to setup a new Nightscout website on Azure.  
+
+**If you plan to use the bridge on Azure, you are advised to obtain an [Azure Pass][Azure Pass] from the Nightscout Foundation.  The Pass will eliminate the cost associated with the recommended "Basic" hosting plan for several months.**
 
 ### Deployment Overview
 
