@@ -55,7 +55,7 @@ You will perform the following steps to deploy the Share to Nightscout bridge.
 
 #### Verify operation
 
-After you have deployed your Share to Nightscout bridge, you will need to wait at least three minutes for data to upload to your Nightscout website.  Once you verify that your website is showing current data, you are done.
+Nightscout requires at least three value BG readings to display data.  If you are deploying a brand new website with your bridge, expect to wait 15 minutes before you see data.  If you're re-using an existing website that has recent BG data, you may only need to wait a few minutes.  Once you verify that your website is showing current data, you are done.
 
 #### More information
 
