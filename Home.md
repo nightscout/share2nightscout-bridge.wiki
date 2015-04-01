@@ -30,3 +30,7 @@ Deploying the bridge to Heroku makes sense for users who want to avoid paying fo
 ### Deploy to Heroku
 
 [[Deploy to Heroku]]
+
+## Updating?
+
+How do I update `share2nightscout-bridge`? See [[Updating]] for how to update.
