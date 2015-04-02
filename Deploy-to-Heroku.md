@@ -50,7 +50,7 @@ If you need a Nightscout website for the bridge, follow the general steps below.
 5. Enter the `API_SECRET` used for your Nightscout website.
 6. Enter your Dexcom Sharer username as the `DEXCOM_ACCOUNT_NAME` variable.
 7. Enter your Dexcom Sharer password as the `DEXCOM_PASSWORD` variable.
-8. Enter your Nightscout website hostname as the `WEBSITE_HOSTNAME` variable.  **Do not include http:// or https://.**
+8. Enter your Nightscout website hostname as the `WEBSITE_HOSTNAME` variable.  **Do not include http:// or https://. Do not include / at the end.**
 9. Scroll down and click the purple **Deploy for Free** button.
 10. After your bridge has deployed, click the **Make your first edit** link at the bottom of the page.
 11. Click on the Resources tab, then press the **Edit** button to the right of where it says "Dynos".
