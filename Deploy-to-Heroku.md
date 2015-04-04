@@ -60,7 +60,7 @@ If you need a Nightscout website for the bridge, follow the general steps below.
 ![Name Bridge App](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_appname.png)
 
 5. Enter the `API_SECRET` used for your Nightscout website.
-![API_SECRET](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_apisecret.png)
+![API_SECRET](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_apisecret2.png)
 
 6. Enter your Dexcom Sharer username as the `DEXCOM_ACCOUNT_NAME` variable.
 ![Dex Share User](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_dexpuser.png)
