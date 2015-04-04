@@ -47,7 +47,7 @@ If you need a Nightscout website for the bridge, follow the general steps below.
 6. Scroll down and click the purple **Deploy for Free** button.
 ![Deploy for Free](http://www.nightscout.info/wp-content/uploads/2015/04/heroku_setupDeploy-for-Free.png)
 
-7. After your website has deployed, click the **View It** link at the bottom of the page to verify that you see a Nightscout website with no data. 
+7. After your website has deployed, click the **View It** link at the bottom of the page to verify that you see a Nightscout website with no data (e.g., a site with a black screen that shows the time on the left and dashes on the right). 
 
 #### Deploy a Share to Nightscout bridge
 
