@@ -60,12 +60,20 @@ If you need a Nightscout website for the bridge, follow the general steps below.
 ![Name Bridge App](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_appname.png)
 
 5. Enter the `API_SECRET` used for your Nightscout website.
-![Heroku Variables for Bridge](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_heroku-variables.png)
+![API_SECRET](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_apisecret.png)
 
 6. Enter your Dexcom Sharer username as the `DEXCOM_ACCOUNT_NAME` variable.
+![Dex Share User](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_dexpuser.png)
+
 7. Enter your Dexcom Sharer password as the `DEXCOM_PASSWORD` variable.
+![Dex Password](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_dexpassword.png)
+
 8. Enter your Nightscout website hostname as the `WEBSITE_HOSTNAME` variable.  **Do not include http:// or https://. Do not include / at the end.**
+![Web Hostname](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_webhost.png)
+
 9. Scroll down and click the purple **Deploy for Free** button.
+![Deploy for Free](http://www.nightscout.info/wp-content/uploads/2015/04/heroku_setupDeploy-for-Free.png)
+
 10. After your bridge has deployed, click the **Make your first edit** link at the bottom of the page.
 11. Click on the Resources tab, then press the **Edit** button to the right of where it says "Dynos".
 ![Dynos Edit](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_dynos0.png)
