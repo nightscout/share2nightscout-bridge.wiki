@@ -54,8 +54,14 @@ If you need a Nightscout website for the bridge, follow the general steps below.
 1. Login to your [GitHub][github] account.  If you don't have a GitHub account, create one.
 2. Fork a copy of [share2nightscout-bridge][repo] to your GitHub account.
 3. From your copy of share2nightscout-bridge on GitHub, click on the purple **Deploy to Heroku** button.
+![Deploy to Heroku](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_deploy-to-heroku.png)
+
 4. On the Heroku deploy screen, enter an app name for your bridge.
+![Name Bridge App](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_appname.png)
+
 5. Enter the `API_SECRET` used for your Nightscout website.
+![Heroku Variables for Bridge](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_heroku-variables.png)
+
 6. Enter your Dexcom Sharer username as the `DEXCOM_ACCOUNT_NAME` variable.
 7. Enter your Dexcom Sharer password as the `DEXCOM_PASSWORD` variable.
 8. Enter your Nightscout website hostname as the `WEBSITE_HOSTNAME` variable.  **Do not include http:// or https://. Do not include / at the end.**
