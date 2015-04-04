@@ -68,7 +68,10 @@ If you need a Nightscout website for the bridge, follow the general steps below.
 9. Scroll down and click the purple **Deploy for Free** button.
 10. After your bridge has deployed, click the **Make your first edit** link at the bottom of the page.
 11. Click on the Resources tab, then press the **Edit** button to the right of where it says "Dynos".
+![Dynos Edit](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_dynos0.png)
+
 12. Slide the slider from 0 to 1 dyno, then press Save.
+![Dynos Save](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_dynos1.png)
 
 #### Verify Operation 
 
