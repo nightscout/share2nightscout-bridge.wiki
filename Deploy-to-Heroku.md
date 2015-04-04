@@ -36,9 +36,16 @@ If you need a Nightscout website for the bridge, follow the general steps below.
     * If you are doing this for the first time, you may find the [Github Step](http://www.nightscout.info/wiki/welcome/monitor-cgm-web) section helpful from the Nightscout setup guide.
     * If you already have a copy of cgm-remote-monitor, you do not need to fork a copy. Use the [Update My Fork tool][update-fork] to verify you have the most recent sources for the `Master` branch and update as necessary.) 
 3. From your copy of cgm-remote-monitor on GitHub, click the purple **Deploy to Heroku** button in the README.
+![Deploy Button](https://www.flickr.com/photos/creativemom/17023228682/)
+
 4. On the Heroku deploy screen, enter an app name for your website.
+![App Name](https://www.flickr.com/photos/creativemom/16817376237/)
 5. Enter a 12 character password for the `API_SECRET` variable. Note: Your API_SECRET value must be exactly 12 characters. (You do not need to fill in any of the other variables.)
+![API_SECRET](https://www.flickr.com/photos/creativemom/16837012788/in/photostream/)
+
 5. Scroll down and click the purple **Deploy for Free** button.
+![Deploy for Free Button](https://www.flickr.com/photos/creativemom/16817391347/)
+
 6. After your website has deployed, click the **View It** link at the bottom of the page to verify that you see a Nightscout website with no data. 
 
 #### Deploy a Share to Nightscout bridge
