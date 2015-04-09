@@ -41,7 +41,7 @@ If you need a Nightscout website for the bridge, follow the general steps below.
 4. On the Heroku deploy screen, enter an app name for your website.
 ![App Name](http://www.nightscout.info/wp-content/uploads/2015/04/heroku_setup-appname.png)
 
-5. Enter a 12 character password for the `API_SECRET` variable. Note: Your API_SECRET value must be exactly 12 characters. (You do not need to fill in any of the other variables.)
+5. Enter a 12 character password for the `API_SECRET` variable. Note: Your API_SECRET value must be at least 12 characters. (You do not need to fill in any of the other variables.)
 ![API_SECRET](http://www.nightscout.info/wp-content/uploads/2015/04/heroku_setup-api_secret1.png)
 
 6. Scroll down and click the purple **Deploy for Free** button.
