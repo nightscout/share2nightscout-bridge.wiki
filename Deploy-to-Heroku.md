@@ -74,7 +74,8 @@ If you need a Nightscout website for the bridge, follow the general steps below.
 9. Scroll down and click the purple **Deploy for Free** button.
 ![Deploy for Free](http://www.nightscout.info/wp-content/uploads/2015/04/heroku_setupDeploy-for-Free.png)
 
-10. After your bridge has deployed, click the **Make your first edit** link at the bottom of the page.
+10. After your bridge has deployed, click the **Make your first edit** link at the bottom of the page. (Note: If you do not see a **Make your first edit** link, but instead see a link to **Manage App,** click that.)
+
 11. Click on the Resources tab, then press the **Edit** button to the right of where it says "Dynos".
 ![Dynos Edit](http://www.nightscout.info/wp-content/uploads/2015/04/bridge_dynos0.png)
 
