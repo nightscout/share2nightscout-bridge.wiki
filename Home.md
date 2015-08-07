@@ -23,6 +23,8 @@ On Azure, the bridge is configured as a webjob for your Nightscout website via t
 
 Deploying the bridge to Heroku makes sense for users who want to avoid paying for a "Basic" web hosting plan through Azure, as well as for Share users who do not have an existing Nightscout website.  On Heroku, the bridge runs as a standalone app that forwards the CGM data to your Nightscout website.  Your Nightscout website can be hosted anywhere including Azure and Heroku.  The bridge should not incur any monthly charges running on Heroku when configured to use a single Heroku dyno.
 
+**Updated:** On Heroku, dynos are now $7/month if they run all day (24/7). Free Heroku dynos must sleep for 6 hours a day. 
+
 ### Deploy to Azure
 
 [[Deploy to Azure]]
