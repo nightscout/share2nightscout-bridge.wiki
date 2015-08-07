@@ -6,7 +6,12 @@
 [heroku-lab]: http://www.nightscout.info/wiki/labs/how-to-heroku
 [update-fork]: http://nightscout.github.io/pages/update-fork/
 
-Setting up the Share to Nightscout bridge on Heroku is very easy whether you have an existing Nightscout website or not.  You can setup the bridge to work with a Nightscout website hosted by Azure, Heroku, or anywhere else.  Heroku is a web hosting service like Windows Azure, however they structure usage and billing differently.  You should be able to run a Nightscout website and bridge app for free on Heroku.
+Setting up the Share to Nightscout bridge on Heroku is very easy whether you have an existing Nightscout website or not.  You can setup the bridge to work with a Nightscout website hosted by Azure, Heroku, or anywhere else.  Heroku is a web hosting service like Windows Azure, however they structure usage and billing differently.  
+
+Note: Heroku pricing has changed. The "dynos" used when setting up and running both the site and the bridge now cost $7 a month for 24/7 usage. They are free if they sleep 6 hours a day, but some users have reported issues running the free dynos. 
+
+Options: $7/month for both bridge and site. OR, set up a free Azure site and set up the bridge on Heroku, which would be $7. 
+
 
 ### Deployment Overview
 
